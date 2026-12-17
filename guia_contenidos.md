@@ -8,6 +8,8 @@ El contenido debe tener capacidad generativa posterior. Esto significa que, a pa
 
 El contenido no debe limitarse a transmitir información, sino que debe proporcionar los elementos conceptuales, formales y metodológicos necesarios para operar con el conocimiento.
 
+Los contenidos siguen el enfoque de la [guía de pedagogía heurística](guia_pedagogia_heuristica.md): el estudiante se enfrenta primero a una situación problemática, formula conjeturas, propone estrategias, experimenta, verifica y reflexiona sobre lo aprendido. Las seis capas de conocimiento descritas a continuación son el **qué** del contenido; la pedagogía heurística determina el **cómo** se presentan al estudiante.
+
 ## 2. Parámetros de generación
 
 Antes de generar el contenido, considerar los siguientes parámetros.
@@ -189,6 +191,25 @@ Por ejemplo:
 
 La validación no debe limitarse a comprobar que un artefacto funciona. Debe permitir determinar si existe una comprensión adecuada de los principios sobre los cuales fue construido.
 
+### Integración pedagógica de las capas
+
+Las capas deben presentarse como recursos de un proceso de descubrimiento, no como una exposición que el estudiante recibe pasivamente. Para ello, cada unidad debe incorporar los siguientes elementos.
+
+| Elemento | Cómo se incorpora | Capa con la que se relaciona |
+|---|---|---|
+| Situación problemática | Un fenómeno, caso o problema concreto presentado **antes** de la explicación, con preguntas que inviten a formular conjeturas por escrito. | Fundamentación conceptual |
+| Incertidumbre manejable | La situación no se resuelve de inmediato; parte de la información debe ser identificada, estimada o descubierta. El propósito y los límites deben ser claros. | Todas |
+| Confusiones frecuentes | Una tabla que contraste creencias frecuentes con lo que conviene saber. | Fundamentación conceptual |
+| Formalización explicada | Cada símbolo definido en una tabla, cada fórmula leída en palabras y al menos un ejemplo resuelto a mano. | Formalización |
+| Predicción antes de experimentar | Antes de cada ejemplo ejecutable, pedir al estudiante que prediga el resultado. Mostrar el resultado esperado verificado. | Instanciación |
+| Preguntas de investigación | En la tabla del espacio de posibilidades, cada elemento modificable se asocia con una pregunta que permite investigarlo. | Espacio de posibilidades |
+| Heurísticas del tema | Una tabla con heurísticas (simplificar, buscar contraejemplos, explorar casos extremos, etc.) aplicadas al tema. Son un repertorio, no una lista obligatoria. | Espacio de posibilidades y activación |
+| Retos graduados | Activadores en niveles inicial, intermedio y avanzado, cada uno con situación, intención, conceptos, producto posible, condiciones y preguntas que pueden surgir. Indican **qué** se busca, no **cómo** hacerlo. | Activación generativa |
+| Acompañamiento con IA | Orientaciones para usar la unidad como contexto con una IA que actúe como interlocutor mayéutico, y preguntas para que el estudiante conserve el control del proceso. | Activación generativa |
+| Lista de verificación | Comprobaciones concretas, casos límite y contraejemplos en forma de lista. | Validación |
+| Reflexión y transferencia | Preguntas que remitan a las conjeturas iniciales y pidan identificar en qué otros problemas sirve la estrategia utilizada. | Reflexión |
+| Orientación docente | Una sesión posible de 60 minutos y las evidencias de proceso que conviene recoger. | Todas |
+
 ## 4. Principios de escritura
 
 ### Modularidad
@@ -248,6 +269,15 @@ Utilizar las siguientes directrices:
 - Distinguir el conocimiento establecido de las interpretaciones y posibilidades especulativas.
 - No inventar referencias, datos, resultados científicos ni atribuciones.
 
+Para que el contenido sea pedagógico y fácil de interpretar:
+
+- Dirigirse directamente al estudiante y usar un lenguaje claro antes que un lenguaje técnico denso.
+- Introducir cada concepto con una explicación en palabras y, cuando ayude, con una analogía; luego presentar su definición precisa.
+- No comprimir varias ideas en una sola oración. Preferir párrafos breves, cada uno con una idea principal.
+- Explicar qué significa cada fórmula en palabras y mostrar un ejemplo numérico resuelto.
+- Comentar el código para que pueda leerse sin conocimientos avanzados de programación, y verificar que el resultado esperado coincide con la ejecución real.
+- Indicar explícitamente cuándo un ejemplo usa datos inventados o un modelo simplificado.
+
 El contenido debe poder leerse como un capítulo de un libro, no como una colección de instrucciones para una inteligencia artificial.
 
 ## 6. Formato de salida
@@ -271,31 +301,33 @@ Evitar depender de plataformas propietarias, servicios específicos de inteligen
 
 ## 7. Estructura recomendada del documento
 
-Utilizar la siguiente estructura como referencia, adaptándola a la naturaleza del conocimiento.
+Utilizar la siguiente estructura como referencia, adaptándola a la naturaleza del conocimiento. Las unidades existentes del libro pueden servir como modelo.
 
-# Título del contenido
+```markdown
+# Título de la unidad
 
-## Introducción
+> En esta unidad vas a descubrir… (una o dos oraciones)
 
-## Fundamentación conceptual
+Ficha: capítulo, nivel, conocimientos previos, tiempo sugerido, al terminar podrás…
 
-## Formalización del conocimiento
+Cómo recorrerla (dos o tres líneas con enlace al README)
 
-## Ejemplos e instancias
-
-## Espacio de posibilidades
-
-## Activadores generativos
-
-## Validación de las construcciones
-
-## Reflexión sobre el aprendizaje
-
-## Conexiones con otros conocimientos
-
+## 1. Situación para explorar          ← situación problemática y conjeturas
+## 2. Ideas clave                      ← fundamentación conceptual y confusiones frecuentes
+## 3. El modelo, paso a paso           ← formalización con símbolos explicados y ejemplo resuelto
+## 4. Experimentar con ejemplos reproducibles  ← instanciación, con predicción previa
+## 5. Qué puedes cambiar y qué puedes investigar  ← espacio de posibilidades
+## 6. Heurísticas útiles para este tema
+## 7. Retos de construcción            ← activadores generativos graduados
+## 8. Trabajar con una IA usando esta unidad
+## 9. ¿Cómo sé que mi construcción es correcta?  ← validación
+## 10. Reflexión y transferencia
+## 11. Para docentes: una sesión posible de 60 minutos
+## Conexiones con otras unidades
 ## Referencias
+```
 
-No es necesario utilizar literalmente estos encabezados cuando una organización diferente facilite la comprensión. Sin embargo, las seis capas de la arquitectura deben estar representadas en el contenido.
+No es necesario utilizar literalmente estos encabezados cuando una organización diferente facilite la comprensión. Sin embargo, las seis capas de la arquitectura y los elementos de la integración pedagógica deben estar representados en el contenido.
 
 ## 8. Integración con sistemas de inteligencia artificial
 
@@ -340,6 +372,8 @@ Antes de finalizar el documento, realizar una revisión utilizando los siguiente
 
 | Criterio | Pregunta de evaluación |
 |---|---|
+| Situación inicial | ¿La unidad parte de una situación que invite a formular conjeturas antes de recibir explicaciones? |
+| Claridad | ¿Una persona del público objetivo puede leer la unidad sin perderse en términos o símbolos no explicados? |
 | Comprensión | ¿El contenido permite comprender los conceptos fundamentales? |
 | Formalización | ¿Las estructuras y relaciones del conocimiento son explícitas? |
 | Reproducibilidad | ¿Los ejemplos pueden reproducirse y modificarse? |
@@ -351,6 +385,7 @@ Antes de finalizar el documento, realizar una revisión utilizando los siguiente
 | Validación | ¿Existen criterios para evaluar los resultados generados? |
 | Autonomía | ¿El estudiante puede definir su propia trayectoria de aprendizaje? |
 | Transferencia | ¿El conocimiento puede aplicarse en contextos diferentes al original? |
+| Metacognición | ¿La unidad invita a revisar las conjeturas iniciales y a reconocer las estrategias utilizadas? |
 | Evolución | ¿El material puede enriquecerse con nuevas contribuciones? |
 
 Si alguno de estos criterios no se cumple, revisar y ampliar el contenido antes de generar la versión final.
